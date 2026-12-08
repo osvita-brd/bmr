@@ -31,10 +31,12 @@
   width: 200px;
   height: 160px;
   object-fit: contain;
+  object-position: center;
   border-radius: 12px;
   background: #f0f0f0;
   flex-shrink: 0;
 }
+
 
 .news-item.window .news-content {
   flex: 1;
@@ -649,7 +651,6 @@ body.menu-open {
   transform: scale(1.05);
 }
 
-/* Модальне вікно */
 .modal {
   display: none;
   position: fixed;
@@ -669,7 +670,43 @@ body.menu-open {
   border-radius: 10px;
 }
 
+/* Відкриття фотографій новин */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 10000;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.9);
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
 
+.modal.active {
+  display: flex;
+}
+
+.modal img {
+  max-width: 95%;
+  max-height: 90vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.modal-close {
+  position: absolute;
+  top: 15px;
+  right: 25px;
+  color: white;
+  font-size: 42px;
+  cursor: pointer;
+}
+
+.news-img {
+  cursor: zoom-in;
+}
 
 
 
