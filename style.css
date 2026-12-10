@@ -98,19 +98,22 @@
 
 
 /* Мобільна адаптивність для вікон новин */
+
 @media (max-width: 768px) {
   .news-item.window {
     flex-direction: column;
   }
 
   .news-item.window .news-img {
-  aspect-ratio: 16 / 9; /* адаптивне співвідношення */
-  height: auto;
-  width: 100%;
-  object-fit: contain;
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 5 / 4;
+    object-fit: contain;
+    background: transparent;
+  }
 }
 
-}
 
 
 /* Загальні стилі для тіла */
