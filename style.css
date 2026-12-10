@@ -64,6 +64,7 @@
 }
 
 /* Текст, який буде розгортатися */
+
 .news-extra {
   overflow: hidden;
   max-height: 0;
@@ -71,14 +72,14 @@
 }
 
 .news-extra.collapsed {
-  /* стан згорнуто */
   max-height: 0;
 }
 
 .news-extra:not(.collapsed) {
-  /* стан розгорнуто: фактична висота вмісту буде обчислена JS або за фіксованою відстанню*/
-  max-height: 1000px; /* достатньо для більшості текстів; при потребі збільшіть */
+  max-height: none;
+  overflow: visible;
 }
+
 
 /* Кнопка керування */
 .toggle-btn {
